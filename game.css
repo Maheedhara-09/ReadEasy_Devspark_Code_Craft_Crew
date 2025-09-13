@@ -1,0 +1,77 @@
+body {
+    font-family: Comic Sans MS, cursive, sans-serif;
+    background: linear-gradient(135deg, #d6d2c9, #f8f1f1);
+    text-align: center;
+    padding: 30px;
+    color: #0a0a0a;
+  }
+  
+  .game-container {
+    background: rgba(255,255,255,0.2);
+    border-radius: 20px;
+    padding: 20px;
+    max-width: 500px;
+    margin: auto;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+  }
+  
+  h1 {
+    font-size: 2.5em;
+  }
+  
+  .options {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+  }
+  
+  .options button {
+    background: #fff;
+    border: none;
+    color: #333;
+    margin: 0 10px;
+    padding: 10px 20px;
+    font-size: 1.5em;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .options button:hover {
+    background: #ffe9e9;
+
+  }
+  
+  .image-box {
+    margin: 20px 0;
+  }
+  
+  .image-box img {
+    max-width: 150px;
+    display: none;
+  }
+  
+  #feedback {
+    font-size: 1.3em;
+    margin-top: 10px;
+  }
+
+  .home-button {
+    position: fixed; /* stays in corner while scrolling */
+    top: 10px;
+    right: 10px;
+    background: #ffcc00;
+    color: #000;
+    padding: 8px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+    transition: transform 0.2s;
+  }
+  
+  .home-button:hover {
+    transform: scale(1.1);
+  }
+  
+  

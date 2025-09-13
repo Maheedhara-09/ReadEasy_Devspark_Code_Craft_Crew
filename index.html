@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReadEasy Pro - AI-Powered Accessible Reading Assistant | OCR & TTS</title>
+  <meta name="description" content="Transform any document into an accessible, dyslexia-friendly reading experience with AI-powered OCR and natural text-to-speech. WCAG AA+ compliant." />
+  <meta name="keywords" content="OCR, text-to-speech, dyslexia, accessibility, reading assistant, AI, document scanner, TTS, WCAG" />
+  <meta name="author" content="ReadEasy Pro" />
+  <link rel="canonical" href="/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ReadEasy Pro - AI-Powered Accessible Reading Assistant" />
+  <meta property="og:description" content="Transform any document into an accessible, dyslexia-friendly reading experience with AI-powered OCR and natural text-to-speech." />
+  <meta property="og:image" content="/og-image.jpg" />
+  <meta property="og:url" content="/" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ReadEasy Pro - AI-Powered Accessible Reading Assistant" />
+  <meta name="twitter:description" content="Transform any document into an accessible, dyslexia-friendly reading experience with AI-powered OCR and natural text-to-speech." />
+  <meta name="twitter:image" content="/og-image.jpg" />
+
+  <!-- Accessibility -->
+  <meta name="theme-color" content="#3B82F6" />
+  <meta name="color-scheme" content="light dark" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="notstyle.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Neue', sans-serif;
+      background: linear-gradient(135deg, #6DD5FA, #FF758C);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px;
+      color: #fff;
+    }
+
+    header {
+      background: #054ec4;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+      border-radius: 0 0 15px 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      width: 100%;
+      margin-bottom: 20px;
+    }
+    h2{
+      font-size: xx-large;
+    }
+
+    .container {
+      flex: 1;
+      text-align: center;
+      max-width: 1200px;
+      width: 100%;
+    }
+
+    .logo {
+      width: 80px;
+      display: block;
+      margin: 0 auto 15px auto;
+      animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+      100% { transform: translateY(0); }
+    }
+
+    footer {
+      margin-top: auto;
+      padding: 15px;
+      text-align: center;
+      font-size: 0.9rem;
+      background: linear-gradient(90deg, #FF9A8B, #FF6A88, #FF99AC);
+      color: #000;
+      border-radius: 15px 15px 0 0;
+      box-shadow: 0 -4px 12px rgba(0,0,0,0.15);
+      animation: fadeIn 1s ease-in-out;
+      width: 100%;
+    }
+
+    footer strong {
+      color: #000000;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Blue Title Bar -->
+  <header>
+    <h1>ReadEasy Pro</h1>
+    <p>AI-Powered Accessible Reading Assistant</p>
+  </header>
+
+  <!-- Home Button -->
+  <a href="walrep.html" class="home-button">🏠 Home</a>
+
+  <div class="container">
+    <!-- Logo -->
+    <img src="logo.jpg" alt="Dyslexia Helper Logo" class="logo">
+
+    <h2>🌟 Dyslexia Helper Hub 🌟</h2>
+    <p>Pick an activity and start learning while having fun!</p>
+
+    <div class="intro">
+      <p>
+        Welcome to <strong>Dyslexia Helper Hub 🌈</strong> — a fun and supportive space 
+        designed to make reading, writing, and learning easier for everyone!  
+        With colorful tools, games, and voice features, this hub helps kids and learners 
+        with dyslexia build confidence while having fun.  
+      </p>
+      
+      <div class="modules">
+        <div class="module-card" id="read">
+          <h2>🔊 Read Text</h2>
+          <p>Listen to any text read aloud in a clear, dyslexia-friendly voice. Perfect for making reading easier and more engaging!</p>
+          <button onclick="location.href='read.html'">Start Reading</button>
+        </div>
+
+        <div class="module-card" id="simplify">
+          <h2>✨ Simplify Text</h2>
+          <p>Convert complex sentences into simple, easy-to-read words. Learning new things has never been this effortless!</p>
+          <button onclick="location.href='simplify.html'">Simplify Now</button>
+        </div>
+
+        <div class="module-card" id="font">
+          <h2>🔤 Toggle Font</h2>
+          <p>Switch between dyslexia-friendly fonts and standard fonts to see which helps you read faster and with less strain.</p>
+          <button onclick="location.href='font.html'">Toggle Fonts</button>
+        </div>
+
+        <div class="module-card" id="stt">
+          <h2>🎤 Speech to Text</h2>
+          <p>Speak aloud and watch your words appear on screen. Helps with writing practice and pronunciation in a fun way!</p>
+          <button onclick="location.href='stt.html'">Try Speech</button>
+        </div>
+
+        <div class="module-card" id="ocr">
+          <h2>📷 Read from Image</h2>
+          <p>Take a picture of any text and let the app read it to you. Perfect for books, signs, and handwritten notes!</p>
+          <button onclick="location.href='ocr.html'">Read Image</button>
+        </div>
+
+        <div class="module-card" id="game">
+          <h2>🎮 Missing Letters Game</h2>
+          <p>Play interactive games where letters are missing, and your task is to complete them. Learn while having tons of fun!</p>
+          <button onclick="location.href='game.html'">Play Game</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 <strong>@Code Craft Crew</strong>  | Built with 💖 for learners everywhere
+  </footer>
+</body>
+</html>

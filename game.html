@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Missing Letters Game</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+
+<body>
+    <!-- Home Button -->
+    <a href="index.html" class="home-button">🏠 Home</a>
+
+    <div class="game-container">
+        <h1>🧩 Missing Letters</h1>
+        <p id="question">Loading...</p>
+
+        <div id="options" class="options"></div>
+
+        <p id="feedback"></p>
+        <div class="image-box">
+            <img id="wordImage" src="" alt="Word image">
+        </div>
+
+        <p id="score">Score: 0</p>
+        <button onclick="nextQuestion()">➡ Next</button>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>

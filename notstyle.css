@@ -1,0 +1,161 @@
+/* Import font */
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap');
+
+/* General Page Style */
+body {
+  margin: 0;
+  font-family: 'Comic Neue', sans-serif;
+  background: linear-gradient(135deg, #6DD5FA, #FF758C);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  color: #111; /* changed for better contrast */
+  text-shadow: 1px 1px 3px rgba(255,255,255,0.6); /* subtle glow for clarity */
+}
+
+header {
+    background: #3B82F6;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 0 0 15px 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  header h1, header p {
+    color: #ffffff !important;
+  }
+  
+/* Intro Section */
+.intro {
+  background: linear-gradient(135deg, #ffecd2, #fcb69f); /* pastel orange/pink vibe */
+  padding: 25px;
+  border-radius: 20px;
+  margin: 25px auto;
+  max-width: 700px;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: #000000; /* darker text for readability */
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(5, 5, 5, 0.2);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.intro strong {
+  color: #7575c0; /* purple pop */
+  font-weight: 900;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  max-width: 1200px;
+  width: 100%;
+}
+
+/* Title */
+h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.6); /* strong outline */
+}
+
+p {
+  font-size: xx-large;
+  margin-bottom: 40px;
+  color: #1f1d1d;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+/* Modules Grid */
+.modules {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+
+  
+}
+
+/* Module Cards */
+.module-card {
+  background: #ffffff;
+  color: #333;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+}
+
+.module-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 15px 35px rgba(0,0,0,0.25);
+}
+
+/* Card Title */
+.module-card h2 {
+  font-size: xx-large;
+  margin-bottom: 15px;
+  color: #000000;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+/* Card Description */
+.module-card p {
+  font-size: larger;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+/* Button Style */
+button {
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(45deg, #2A9D8F, #6FE7D9);
+  transition: all 0.3s ease;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.4);
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.25);
+}
+
+
+.home-button {
+    position: fixed; /* stays in corner while scrolling */
+    top: 10px;
+    right: 10px;
+    background: #ffcc00;
+    color: #000;
+    padding: 8px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+    transition: transform 0.2s;
+  }
+  
+  .home-button:hover {
+    transform: scale(1.1);
+  }
+  
+  .logo {
+    width: 80px;
+    position: fixed; /* stays in corner */
+    top: 10px;
+    left: 10px;
+    animation: float 3s ease-in-out infinite;
+    z-index: 100; /* above content */
+  }
